@@ -27,7 +27,7 @@
      - Fast & Secure Infrastructure
      - 24/7 Dedicated Support
    - **COMPLETED WEBSITES (PORTFOLIO)**:
-     - **Andava Travels** ([www.andavatravels.in](https://www.andavatravels.in)) – Travel, Tour & Cab Booking Platform.
+     - **Andavar Travels** ([www.andavartravels.in](https://www.andavartravels.in)) – Travel, Tour & Cab Booking Platform.
      - **Sri Saravana Covering** ([sri-saravana-covering.vercel.app](https://sri-saravana-covering.vercel.app)) – Modern Jewelry & E-Commerce Store.
      - **Sri Moorthy Transport** ([www.srimoorthytransport.in](https://www.srimoorthytransport.in)) – Packers & Movers / Transport & Logistics Platform.
    - **ABOUT US**:
